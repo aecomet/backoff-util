@@ -1,6 +1,6 @@
 {
   "name": "@aecomet/backoff-util",
-  "version": "2.5.1",
+  "version": "2.5.2",
   "description": "A utility to use retry any functions",
   "keywords": [
     "exponential backoff",
